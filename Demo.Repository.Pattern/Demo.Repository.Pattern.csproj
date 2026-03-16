@@ -27,7 +27,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="AutoMapper" Version="12.0.1" />
+		<PackageReference Include="AutoMapper" Version="15.1.1" />
 		<!--<PackageReference Include="DelegateDecompiler" Version="0.32.0" />
 		<PackageReference Include="DelegateDecompiler.EntityFrameworkCore" Version="0.32.0" />-->
 
